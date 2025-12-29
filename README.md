@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hey there! I’m Aditya<br><br>💻 Frontend Developer with 4+ years of experience<br>🎯 Passionate about building scalable, user-friendly web apps<br>⚛️ React • TypeScript • JavaScript<br>🧩 Micro-frontends • Module Federation • Reusable UI systems<br>📊 Dashboards • Data visualization • Performance optimization<br><br>🏓 Table tennis enthusiast<br><br>🚀 Always learning, always building — open to collaboration!
+👋 Hey there! I’m Aditya<br><br>💻 Frontend Developer with 4+ years of experience<br>🎯 Passionate about building scalable, user-friendly web apps<br>⚛️ React • TypeScript • JavaScript<br>🧩 Monorepo • Micro-frontends • Module Federation • Reusable UI systems<br>📊 Dashboards • Data visualization • Performance optimization<br><br>🏓 Table tennis enthusiast<br><br>🚀 Always learning, always building!
 
 
 ## 🌐 Socials:
